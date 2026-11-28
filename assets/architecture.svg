@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+<title id="title">JAKEN CORE conceptual architecture</title><desc id="desc">Human-controlled task routing, optional AI roles, evidence review and knowledge retention. No autonomous runtime.</desc>
+<rect width="960" height="480" rx="14" fill="#0B1018"/>
+<g font-family="Arial,sans-serif">
+<text x="34" y="40" fill="#F2F6FC" font-size="24" font-weight="700">Human-controlled workflow</text>
+<text x="34" y="62" fill="#B7C7DA" font-size="13">Conceptual documentation architecture - not a deployed service</text>
+<rect x="300" y="83" width="360" height="52" rx="7" fill="#142338" stroke="#80B9FF"/>
+<text x="480" y="106" text-anchor="middle" fill="#F2F6FC" font-size="16" font-weight="700">Human operator</text><text x="480" y="123" text-anchor="middle" fill="#B7C7DA" font-size="12">Task brief / permissions / approval</text>
+<path d="M480 135V155M126 155H834M126 155V173M362 155V173M598 155V173M834 155V173" stroke="#80B9FF" fill="none" opacity=".8"/>
+<rect x="16" y="173" width="220" height="63" rx="7" fill="#142338" stroke="#334155"/><text x="126" y="198" text-anchor="middle" font-size="16" fill="#80B9FF" font-weight="700">Architecture</text><text x="126" y="218" text-anchor="middle" font-size="12" fill="#F2F6FC">Claude</text><rect x="252" y="173" width="220" height="63" rx="7" fill="#142338" stroke="#334155"/><text x="362" y="198" text-anchor="middle" font-size="16" fill="#80B9FF" font-weight="700">Implementation</text><text x="362" y="218" text-anchor="middle" font-size="12" fill="#F2F6FC">ChatGPT</text><rect x="488" y="173" width="220" height="63" rx="7" fill="#142338" stroke="#334155"/><text x="598" y="198" text-anchor="middle" font-size="16" fill="#80B9FF" font-weight="700">Research</text><text x="598" y="218" text-anchor="middle" font-size="12" fill="#F2F6FC">Gemini</text><rect x="724" y="173" width="220" height="63" rx="7" fill="#142338" stroke="#334155"/><text x="834" y="198" text-anchor="middle" font-size="16" fill="#80B9FF" font-weight="700">Local validation</text><text x="834" y="218" text-anchor="middle" font-size="12" fill="#F2F6FC">Commands / evidence</text>
+<path d="M126 236V255M362 236V255M598 236V255M834 236V255M126 255H834M480 255V275" stroke="#80B9FF" fill="none" opacity=".8"/>
+<rect x="300" y="275" width="360" height="54" rx="7" fill="#142338" stroke="#80B9FF"/>
+<text x="480" y="297" fill="#F2F6FC" font-size="16" text-anchor="middle" font-weight="700">Quality gate</text><text x="480" y="315" fill="#B7C7DA" font-size="12" text-anchor="middle">Evidence / privacy / human review</text>
+<path d="M480 329V348H249V363M480 348H711V363" stroke="#80B9FF" fill="none"/>
+<rect x="34" y="363" width="430" height="67" rx="7" fill="#142338" stroke="#334155"/><text x="249" y="388" fill="#80B9FF" font-size="16" font-weight="700" text-anchor="middle">Knowledge retention</text><text x="249" y="410" fill="#F2F6FC" font-size="12" text-anchor="middle">Markdown / metadata / decisions / archive</text>
+<rect x="496" y="363" width="430" height="67" rx="7" fill="#142338" stroke="#334155" stroke-dasharray="5 4"/><text x="711" y="388" fill="#80B9FF" font-size="16" font-weight="700" text-anchor="middle">Optional authorized action</text><text x="711" y="410" fill="#F2F6FC" font-size="12" text-anchor="middle">Approval required / execution not supplied</text>
+<text x="34" y="457" fill="#B7C7DA" font-size="12">Model roles are recommendations, not automatic integrations or benchmark claims.</text>
+</g></svg>

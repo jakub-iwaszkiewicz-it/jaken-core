@@ -1,0 +1,6 @@
+/* Optional visual layer for the synthetic demo vault. */
+.markdown-reading-view h1 { border-bottom: 2px solid #80B9FF; padding-bottom: .35em; }
+.markdown-reading-view h2 { border-bottom: 1px solid var(--background-modifier-border); padding-bottom: .25em; }
+.markdown-reading-view blockquote { border-left: 3px solid #80B9FF; padding: .6em 1em; }
+.markdown-reading-view th { background: var(--background-secondary); }
+.callout[data-callout="system"] { --callout-color: 128, 185, 255; --callout-icon: lucide-cpu; }

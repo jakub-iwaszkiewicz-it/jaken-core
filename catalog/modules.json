@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-11-28",
+  "kind": "documentation-and-synthetic-demo",
+  "automationExecuted": false,
+  "modelRouting": "manual",
+  "modules": [
+    {
+      "id": "ai-workflow",
+      "path": "docs/ai-workflow.md",
+      "status": "documented"
+    },
+    {
+      "id": "knowledge",
+      "path": "docs/knowledge-architecture.md",
+      "status": "documented"
+    },
+    {
+      "id": "prompts",
+      "path": "prompts/README.md",
+      "status": "templates-supplied"
+    },
+    {
+      "id": "automation",
+      "path": "workflows/lead-triage.md",
+      "status": "design-only"
+    },
+    {
+      "id": "demo-vault",
+      "path": "demo-vault/Start.md",
+      "status": "files-supplied-ui-not-tested"
+    },
+    {
+      "id": "quality-control",
+      "path": "docs/quality-control.md",
+      "status": "documented"
+    }
+  ]
+}

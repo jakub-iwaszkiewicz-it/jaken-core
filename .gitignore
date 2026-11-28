@@ -1,0 +1,16 @@
+# Local and sensitive data
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.age
+*.zip
+*.log
+.DS_Store
+__MACOSX/
+**/.obsidian/workspace*
+**/.obsidian/plugins/
+**/.obsidian/cache/
+private/
+exports/
