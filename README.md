@@ -2,7 +2,9 @@
 
 # JAKEN CORE
 
-**AI-assisted workflows, knowledge management and human-controlled automation design.**
+I use these notes to break tasks into steps, keep track of decisions and review AI suggestions. The examples use fictional data.
+
+**Personal notes and templates for working with AI.**
 
 JAKEN CORE is the knowledge and workflow layer of Jakub Iwaszkiewicz's personal IT portfolio. It documents how a human operator can select tools, capture technical knowledge, review AI-generated outputs and maintain reusable procedures.
 
